@@ -1,0 +1,12 @@
+[2025-02-19 13:58:15 : INFO] - Pruning the Cache log file 
+[2025-02-19 13:58:16 : INFO] - Cache for URL: https://rareradio.ancorathemes.com/?p=4726 has been purged, triggered by action: save_post 
+[2025-02-19 13:58:16 : INFO] - Cache for blog post has been purged due to updates to post with Title: "Auto Draft" and URL: https://rareradio.ancorathemes.com/?p=4726, triggered by action: save_post 
+[2025-02-19 13:58:16 : INFO] - Cache for previous post (with URL: https://rareradio.ancorathemes.com/native-instruments-product-launches-past-year/) adjacent to post with id: 4726 has been purged, triggered by action: save_post 
+[2025-02-19 13:58:16 : INFO] - Cache for all archives page associated with post_type: post and Title: "Auto Draft" have been purged, triggered by action: save_post 
+[2025-02-19 14:07:52 : INFO] - Full Cache Purge triggered by action: wpo_active_plugin_or_theme_updated 
+[2025-02-19 14:08:52 : INFO] - Full Cache Purge triggered by: WP_Optimize_Cache_Commands::purge_page_cache 
+[2025-02-19 14:08:53 : INFO] - Full Cache Purge triggered by: WPO_Page_Cache::disable 
+[2025-02-19 14:08:53 : INFO] - Pruning the Cache log file 
+[2025-02-19 14:09:00 : INFO] - Full Cache Purge triggered by: plugin activation/deactivation 
+[2025-02-19 14:09:00 : INFO] - Full Cache Purge triggered by: WPO_Page_Cache::disable 
+[2025-02-19 14:09:00 : INFO] - Full Cache Purge triggered by: WP_Optimize_Minify_Cache_Functions::purge_others 

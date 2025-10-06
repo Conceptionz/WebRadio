@@ -1,0 +1,187 @@
+Version 1.0.17
+    Added:
+        - WP 6.8.1 compatibility
+
+    Fixed:
+        - Improve theme styles
+        - Update plugins to their latest version
+
+    Changed:
+        - Update demo data
+
+Version 1.0.16
+    Added:
+        - WP 6.7.2 compatibility
+
+    Fixed:
+        - Improve theme styles
+        - Update plugins to their latest version
+        - Scripts libraries are updated
+
+    Changed:
+        - Update demo data
+
+Version 1.0.15.1
+	Fixed: 
+        - compatibility with Elementor plugin
+
+Version 1.0.15
+    Added:
+        - WP 6.6.2 compatibility
+
+    Fixed:
+        - Improve theme styles
+        - Update plugins to their latest version
+        - Scripts libraries are updated
+
+    Changed:
+        - Update demo data
+
+Version 1.0.14
+    Added:
+    	- WP 6.5.5 compatibility
+
+    Fixed:
+		- Theme styles
+		- Compatibility with Ditty 3+ plugin
+
+    Removed:
+    	- elegro Crypto Payment plugin
+
+Version 1.0.13
+	Added:
+		- WP 6.4.3 compatibility
+	Fixed:
+		- Update plugins to their latest versions
+		- Improve theme styles
+	Changed:
+		- Update demo data
+
+Version 1.0.12
+	Added:
+		- WP 6.4.1 compatibility
+		- New Twitter & TikTok icons
+	Fixed:
+		- Update plugins to their latest versions
+		- Improve theme styles
+	Changed:
+		- Update demo data
+
+Version 1.0.11
+	Added:
+		- WP 6.2.2 compatibility
+	Fixed:
+		- Update plugins to their latest versions
+		- Improve theme styles
+
+Version 1.0.10
+	Fixed:
+    	- Import Essential Grid 3.0.17+ plugin
+
+Version 1.0.9
+	Added:
+		- WP 6.1.1 compatibility
+		- The Events Calendar 6.0.5 compatibility
+	Fixed:
+		- Update plugins to their latest versions
+		- Improve theme styles
+	Changed:
+		- Update demo data
+
+Version 1.0.8
+	Added:
+		- WP 6.0.2 compatibility
+
+	Fixed:
+		- Update plugins to their latest versions
+		- Improve theme styles
+
+	Changed:
+		- Update demo data
+
+Version 1.0.7
+	Added:
+		- WP 5.9.3 compatibility
+		- Smash Balloon Instagram Feed
+
+	Fixed:
+		- Update plugins to their latest versions
+
+	Changed:
+		- Update demo data
+
+	Removed:
+		- ThemeREX Socials
+
+Version 1.0.6
+	Added:
+		- WP 5.8.2 compatibility
+
+	Fixed:
+		- Update plugins to their latest versions
+
+	Changed:
+		- Update demo data
+
+Version 1.0.5
+	Added:
+		- WP 5.8 compatibility
+		- PHP 8.0 compatibility
+
+	Fixed:
+		- Update plugins to their latest versions
+		- Improve theme styles
+
+	Changed:
+		- Update demo data
+
+Version 1.0.4
+	Added:
+		- WP 5.7.2 compatibility
+
+	Fixed:
+		- Update plugins to their latest versions
+
+	Changed:
+		- Update demo data
+
+Version 1.0.3
+	Added:
+		- WP 5.6.1 compatibility
+		- ThemeREX Socials plugin
+
+	Fixed:
+		- Update plugins to their latest versions
+		- Improve theme styles
+
+	Changed:
+		- Update demo data
+
+	Removed:
+		- Instagram Feed plugin
+
+Version 1.0.2
+	Added:
+		- WP 5.5.1 compatibility
+		- PHP 7.4 compatibility
+		- ThemeREX Updater plugin
+		- elegro Crypto Payment plugin
+
+	Fixed:
+		- Update plugins to their latest versions
+
+	Changed:
+		- Update demo data
+
+Update 1.0.1
+	Fix
+		- ThemeREX Addons vulnerability fixed
+
+
+Release 1.0
+		- Plugin TRX Addons has been edited:
+			wp-content\plugins\trx_addons\components\widgets\audio\audio.php (39,52-54,58,103,104,121-124,133-136,147-156,298-313)
+			wp-content\plugins\trx_addons\components\widgets\audio\audio-sc.php (27)
+			wp-content\plugins\trx_addons\components\widgets\audio\audio-sc-elementor.php (116-126,159,172,184,196,208,222,236,266-269,319-355,)
+			wp-content\plugins\trx_addons\components\api\the-events-calendar\the-events-calendar-sc-elementor.php (98)
+			wp-content\plugins\trx_addons\components\includes\plugin.media.php (793 - 811)
